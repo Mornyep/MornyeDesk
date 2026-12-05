@@ -1,0 +1,9 @@
+// 默认用本机临时签名（Sign to Run Locally），不需要开发者账号。
+// 想用自己的证书：在同一目录建 Local.xcconfig（已被 .gitignore 忽略），写上
+//   CODE_SIGN_IDENTITY = Apple Development
+//   DEVELOPMENT_TEAM = 你的 Team ID
+// 用固定证书签名后，辅助功能、钥匙串等授权在重新构建后不会丢。
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+#include? "Local.xcconfig"
